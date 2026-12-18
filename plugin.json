@@ -1,0 +1,17 @@
+{
+  "name": "tst-playwright-e2e-flake-free",
+  "displayName": "Flake-Free End-to-End Browser Testing with Playwright (Kiểm thử E2E trình duyệt không lỗi ngẫu nhiên với Playwright)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/tst-playwright-e2e-flake-free",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Flake-Free End-to-End Browser Testing with Playwright | Kiểm thử E2E trình duyệt không lỗi ngẫu nhiên với Playwright - Xây dựng bài test E2E Playwright đáng tin cậy nhờ web-first",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply tst-playwright-e2e-flake-free (Kiểm thử E2E trình duyệt không lỗi ngẫu nhiên với Playwright) to my current task",
+    "Validate inputs and checklist for tst-playwright-e2e-flake-free"
+  ]
+}
